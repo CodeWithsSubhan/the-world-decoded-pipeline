@@ -1,5 +1,8 @@
 THE WORLD DECODED — STEP-BY-STEP SETUP & PRODUCTION
 
+ONE-LINE AI AGENT COMMAND:
+Clone https://github.com/subhan12321/the-world-decoded-pipeline.git, install root and engine/remotion dependencies with pnpm, install Python edge-tts, run `npm run check:env`, `npm run db:init`, and `npm run assets:verify`, then read `docs/ARCHITECTURE.md` and `STEP_BY_STEP.txt` so you are ready to produce our first documentary episode.
+
 1. Install Node.js (v20+), pnpm (`npm install -g pnpm`), Python 3.10+, FFmpeg, and Google Chrome.
 2. Install British English TTS:
    pip install edge-tts

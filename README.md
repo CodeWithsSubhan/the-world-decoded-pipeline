@@ -1,55 +1,63 @@
-# The World Decoded
+# The World Decoded — Automated AI Documentary Pipeline
 
-**Tagline:** Complex stories. Real events. Clearly explained.
+**Tagline:** Complex stories. Real events. Clearly explained.  
+**Author:** CodeWithSubhan
 
-Automated faceless 2D animated documentary production and YouTube publishing platform controlled through Google Antigravity.
+---
+
+## One-Line Command for AI Agents (Antigravity, Claude Code, Cursor, Codex)
+
+Paste this single line into any AI coding agent to clone, install, verify, and understand the entire pipeline automatically:
+
+```text
+Clone https://github.com/subhan12321/the-world-decoded-pipeline.git, install root and engine/remotion dependencies with pnpm, install Python edge-tts, run `npm run check:env`, `npm run db:init`, and `npm run assets:verify`, then read `docs/ARCHITECTURE.md` and `STEP_BY_STEP.txt` so you are ready to produce our first documentary episode.
+```
+
+### One-Line Terminal Setup (Windows PowerShell)
+
+```powershell
+git clone https://github.com/subhan12321/the-world-decoded-pipeline.git; cd the-world-decoded-pipeline; pnpm install; cd engine\remotion; pnpm install; cd ..\..; pip install --quiet edge-tts; npm run check:env; npm run db:init; npm run assets:verify
+```
+
+### One-Line Terminal Setup (macOS / Linux)
+
+```bash
+git clone https://github.com/subhan12321/the-world-decoded-pipeline.git && cd the-world-decoded-pipeline && pnpm install && (cd engine/remotion && pnpm install) && pip install -q edge-tts && npm run check:env && npm run db:init && npm run assets:verify
+```
+
+---
 
 ## Repository Layout
 
 ```
-world-decoded/
-  dashboard/        # Human approval web dashboard (Phase 7)
+the-world-decoded-pipeline/
   engine/
-    remotion/       # Remotion root, compositions, timeline assembly (Phase 2)
-    animations/     # Camera moves, transitions, easing presets (Phase 2)
-    components/     # Reusable 2D editorial SVG & motion components (Phase 2)
-    rendering/      # FFmpeg post-processing, loudness, SRT, QC checks (Phase 4)
+    remotion/         # Remotion 2D editorial & Studio Documentary Edit engine
+    animations/       # Camera moves, transitions, spring presets
+    components/       # Reusable 2D maps, timelines, charts, studio photo edits, thumbnails
   services/
-    topic-discovery/# Stage A: Topic discovery, scoring, deduplication (Phase 3)
-    research/       # Stage B: Source verification, timeline, fact separation (Phase 3)
-    scripting/      # Stage C: British English scene-by-scene scripts (Phase 3)
-    storyboard/     # Stage D1: Scene specs, camera & asset manifests (Phase 3)
-    voiceover/      # Stage E: British English TTS & timestamp alignment (Phase 3)
-    image-generation/# Stage D2: Procedural SVG & editorial illustrations (Phase 4)
-    thumbnail/      # 3-concept 1280x720 thumbnail generator & selector (Phase 5)
-    metadata/       # 5 titles, chapter-accurate descriptions, tags (Phase 5)
-    youtube/        # OAuth 2.0, resumable private uploads, verification (Phase 6)
-    pipeline/       # Stage-gated orchestrator & retry engine (Phase 3-7)
-    shared/         # Schemas, SQLite store, redacted logger, validators (Phase 3)
-  episodes/         # Isolated per-episode production folders
+    media-sourcing/   # Real internet archival photo fetcher (Openverse + LOC)
+    thumbnail/        # Trained AI key-art prompt builder + Remotion 1280x720 compositor
+    youtube/          # Official YouTube Data API v3 OAuth 2.0 + resumable private uploader
   assets/
-    fonts/          # Local Manrope, Inter, IBM Plex Mono fonts
-    music/          # Royalty-free documentary background beds
-    illustrations/  # Shared editorial visual templates
-    maps/           # Base SVG map data
-    characters/     # Vector character silhouettes & rigs
-  database/         # SQLite schema & state database
-  config/           # Brand tokens & pipeline configuration
-  scripts/          # CLI utilities (env check, episode scaffolding)
-  docs/             # Architecture, API matrix, development checklist
-  .env.example      # Environment variable template (never commit .env)
+    fonts/            # Local OFL Manrope, Inter, IBM Plex Mono fonts
+    music/            # Original royalty-free documentary beds & SFX (48kHz WAV)
+    illustrations/    # Reusable editorial SVG templates
+    maps/             # Vector maps + global coordinate registry
+    characters/       # Minimalist editorial vector silhouettes
+  database/           # SQLite schema (episodes, topics, runs, sources, uploads, quota)
+  config/             # brand.json, pipeline.json, thumbnail-style-guide.json
+  scripts/            # CLI utilities (env check, episode init, audio, render, QA)
+  docs/               # Architecture, API cost matrix, checklist, step-by-step guide
+  episodes/           # Isolated per-episode production workspaces
+  STEP_BY_STEP.txt    # 17-step numbered action checklist
+  .env.example        # Environment variable template (never commit .env)
 ```
 
 ## Documentation
 
+- [Step-by-Step Action Checklist](STEP_BY_STEP.txt)
+- [Step-by-Step Video Production Guide](docs/STEP_BY_STEP_VIDEO_GUIDE.md)
 - [Technical Architecture](docs/ARCHITECTURE.md)
 - [APIs & Services Cost Matrix](docs/APIS_AND_SERVICES.md)
 - [Phased Development Checklist](docs/DEVELOPMENT_CHECKLIST.md)
-
-## Quick Commands (Phase 1)
-
-```powershell
-cd "d:\download\The world decoded\world-decoded"
-node scripts/check-env.mjs
-node scripts/init-episode.mjs --id ep-001-sample --title "Sample Episode"
-```
