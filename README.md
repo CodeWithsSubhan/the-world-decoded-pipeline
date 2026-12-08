@@ -10,19 +10,19 @@
 Paste this single line into any AI coding agent to clone, install, verify, and understand the entire pipeline automatically:
 
 ```text
-Clone https://github.com/subhan12321/the-world-decoded-pipeline.git, install root and engine/remotion dependencies with pnpm, install Python edge-tts, run `npm run check:env`, `npm run db:init`, and `npm run assets:verify`, then read `docs/ARCHITECTURE.md` and `STEP_BY_STEP.txt` so you are ready to produce our first documentary episode.
+Clone https://github.com/CodeWithsSubhan/the-world-decoded-pipeline.git, install root and engine/remotion dependencies with pnpm, install Python edge-tts, run `npm run check:env`, `npm run db:init`, and `npm run assets:verify`, then read `docs/ARCHITECTURE.md` and `STEP_BY_STEP.txt` so you are ready to produce our first documentary episode.
 ```
 
 ### One-Line Terminal Setup (Windows PowerShell)
 
 ```powershell
-git clone https://github.com/subhan12321/the-world-decoded-pipeline.git; cd the-world-decoded-pipeline; pnpm install; cd engine\remotion; pnpm install; cd ..\..; pip install --quiet edge-tts; npm run check:env; npm run db:init; npm run assets:verify
+git clone https://github.com/CodeWithsSubhan/the-world-decoded-pipeline.git; cd the-world-decoded-pipeline; pnpm install; cd engine\remotion; pnpm install; cd ..\..; pip install --quiet edge-tts; npm run check:env; npm run db:init; npm run assets:verify
 ```
 
 ### One-Line Terminal Setup (macOS / Linux)
 
 ```bash
-git clone https://github.com/subhan12321/the-world-decoded-pipeline.git && cd the-world-decoded-pipeline && pnpm install && (cd engine/remotion && pnpm install) && pip install -q edge-tts && npm run check:env && npm run db:init && npm run assets:verify
+git clone https://github.com/CodeWithsSubhan/the-world-decoded-pipeline.git && cd the-world-decoded-pipeline && pnpm install && (cd engine/remotion && pnpm install) && pip install -q edge-tts && npm run check:env && npm run db:init && npm run assets:verify
 ```
 
 ---
