@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 360" width="240" height="360">
+  <!-- Diplomat Silhouette (Structured Suit & Tie) -->
+  <g transform="translate(120, 320)">
+    <path d="M -60 -150 C -60 -202, 60 -202, 60 -150 L 50 0 L -50 0 Z" fill="#24344D" stroke="#54B8C5" stroke-width="3.5"/>
+    <polygon points="-16,-192 0,-124 16,-192" fill="#F4F0E7"/>
+    <polygon points="-5,-180 5,-180 8,-132 0,-118 -8,-132" fill="#F26B38"/>
+    <circle cx="0" cy="-242" r="40" fill="#101B2D" stroke="#54B8C5" stroke-width="4"/>
+  </g>
+</svg>

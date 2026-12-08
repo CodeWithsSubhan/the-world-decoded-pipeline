@@ -1,0 +1,17 @@
+{
+  "palette": {
+    "midnightNavy": "#101B2D",
+    "paperCream": "#F4F0E7",
+    "signalOrange": "#F26B38",
+    "dataTeal": "#54B8C5"
+  },
+  "illustrations": [
+    { "id": "dossier_classified_folder", "file": "dossier_classified_folder.svg", "categories": ["Mysteries and investigations", "History and forgotten events"] },
+    { "id": "subsea_cable_crosssection", "file": "subsea_cable_crosssection.svg", "categories": ["Science and technology", "Geopolitics and world affairs"] },
+    { "id": "global_finance_vault", "file": "global_finance_vault.svg", "categories": ["Business and economics"] },
+    { "id": "investigation_evidence_board", "file": "investigation_evidence_board.svg", "categories": ["Mysteries and investigations"] },
+    { "id": "satellite_orbit_network", "file": "satellite_orbit_network.svg", "categories": ["Science and technology", "Geopolitics and world affairs"] },
+    { "id": "industrial_infrastructure", "file": "industrial_infrastructure.svg", "categories": ["Disasters and human stories", "Business and economics"] },
+    { "id": "channel_intro_slate", "file": "channel_intro_slate.svg", "categories": ["Brand"] }
+  ]
+}

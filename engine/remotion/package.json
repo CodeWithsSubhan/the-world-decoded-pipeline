@@ -1,0 +1,26 @@
+{
+  "name": "@world-decoded/remotion-engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Remotion 2D editorial animation engine for The World Decoded",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "smoke:render": "remotion render src/index.ts DocumentaryEpisode-16x9 ../../episodes/_smoke-test/output/phase2_smoke.mp4 --frames=0-149 --overwrite",
+    "smoke:still": "remotion still src/index.ts ThumbnailStill ../../episodes/_smoke-test/thumbnail/phase2_smoke.jpg --image-format=jpeg --overwrite"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.290",
+    "@remotion/cli": "^4.0.290",
+    "@remotion/google-fonts": "^4.0.290",
+    "@remotion/renderer": "^4.0.290",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.290"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.8.2"
+  }
+}

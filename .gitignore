@@ -1,0 +1,27 @@
+# Secrets & Credentials
+.env
+.env.local
+.env.*.local
+config/.youtube-tokens.json
+config/*.secret.json
+
+# Dependencies & Build Artifacts
+node_modules/
+dist/
+build/
+.next/
+out/
+*.tsbuildinfo
+
+# Local Database & Runtime Logs
+database/*.db
+database/*.db-wal
+database/*.db-shm
+episodes/**/output/*.mp4
+episodes/**/narration/*.wav
+episodes/**/logs/*.jsonl
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <rect width="1600" height="900" fill="#101B2D"/>
+  <!-- Subtle Grid -->
+  <g stroke="#2E405C" stroke-width="1" opacity="0.35">
+    <line x1="0" y1="225" x2="1600" y2="225"/><line x1="0" y1="450" x2="1600" y2="450"/><line x1="0" y1="675" x2="1600" y2="675"/>
+    <line x1="400" y1="0" x2="400" y2="900"/><line x1="800" y1="0" x2="800" y2="900"/><line x1="1200" y1="0" x2="1200" y2="900"/>
+  </g>
+  <!-- Brand Emblem -->
+  <g transform="translate(800, 340)">
+    <circle r="110" fill="none" stroke="#54B8C5" stroke-width="3" stroke-dasharray="8 8"/>
+    <circle r="68" fill="none" stroke="#F4F0E7" stroke-width="3"/>
+    <circle r="16" fill="#F26B38"/>
+    <line x1="-145" y1="0" x2="145" y2="0" stroke="#54B8C5" stroke-width="2" opacity="0.7"/>
+    <line x1="0" y1="-145" x2="0" y2="145" stroke="#54B8C5" stroke-width="2" opacity="0.7"/>
+  </g>
+  <text x="800" y="545" text-anchor="middle" fill="#F4F0E7" font-family="Manrope, sans-serif" font-weight="800" font-size="68" letter-spacing="4">THE WORLD DECODED</text>
+  <text x="800" y="608" text-anchor="middle" fill="#54B8C5" font-family="IBM Plex Mono, monospace" font-size="24" letter-spacing="4">COMPLEX STORIES. REAL EVENTS. CLEARLY EXPLAINED.</text>
+</svg>

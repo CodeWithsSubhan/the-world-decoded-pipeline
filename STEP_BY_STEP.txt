@@ -1,0 +1,42 @@
+THE WORLD DECODED — STEP-BY-STEP SETUP & PRODUCTION
+
+1. Install Node.js (v20+), pnpm (`npm install -g pnpm`), Python 3.10+, FFmpeg, and Google Chrome.
+2. Install British English TTS:
+   pip install edge-tts
+3. Extract `subhan_pipeline_setup.zip` and open PowerShell inside the `world-decoded` folder.
+4. Install root dependencies:
+   pnpm install
+5. Install Remotion engine dependencies:
+   cd engine\remotion
+   pnpm install
+   cd ..\..
+6. Verify environment, initialize SQLite database, and verify all 32 brand assets:
+   npm run check:env
+   npm run db:init
+   npm run assets:verify
+7. Create a new episode folder:
+   node scripts/init-episode.mjs --id ep-002-my-topic --title "Your Episode Title" --category "Mysteries and investigations" --format long_form
+8. Add your verified sources to `episodes/<id>/research/research_report.json` and `sources.json`.
+9. Add your British English script and shot list to `episodes/<id>/storyboard/storyboard.json`.
+10. Fetch real licensed internet archival photos:
+    node scripts/fetch-cooper-media.mjs
+11. Generate British English narration (`en-GB-RyanNeural`), subtitles (`episode.srt`), and `-14 LUFS` mixed soundtrack:
+    python scripts/build-cooper-audio.py
+12. Generate text-free cinematic AI key art (16:9, subject on right, dark navy space on left) using `config/thumbnail-style-guide.json`, then composite `1280x720` typography:
+    node -e "import('./services/thumbnail/thumbnail-pipeline.mjs').then(m => console.log(m.compositeCinemaThumbnail({ backgroundImagePath: 'episodes/<id>/thumbnail/ai_bg.jpg', outputJpgPath: 'episodes/<id>/thumbnail/thumbnail.jpg', topWord: 'TOP', bottomWord: 'WORD' })))"
+13. Render `1920x1080` 30 FPS H.264/AAC documentary video and run automated QA:
+    node scripts/render-cooper-episode.mjs
+    node scripts/assemble-cooper-episode.mjs
+14. Generate 5 YouTube titles, chapter-accurate description, tags, and `metadata.json`:
+    node scripts/generate-cooper-metadata.mjs
+15. Connect YouTube OAuth 2.0:
+    - Enable YouTube Data API v3 in Google Cloud Console.
+    - Create OAuth 2.0 Web Client ID with redirect URI: http://localhost:3000/api/youtube/oauth/callback
+    - Add your YouTube email under Test Users (or click Publish App).
+    - Copy `.env.example` to `.env` and fill in `YOUTUBE_CLIENT_ID` and `YOUTUBE_CLIENT_SECRET`.
+    - Run:
+      npm run youtube:auth
+16. Upload your finished episode as Private (with thumbnail, SRT captions, chapters, and verification):
+    npm run youtube:upload -- --episode ep-001-db-cooper
+17. Review in YouTube Studio, then publish publicly only when approved:
+    npm run youtube:publish -- --episode ep-001-db-cooper --confirm-public

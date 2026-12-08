@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" width="1920" height="960">
+  <rect width="1000" height="500" fill="#101B2D"/>
+  <g stroke="#2E405C" stroke-width="1" stroke-dasharray="4 6" opacity="0.5">
+    <line x1="0" y1="125" x2="1000" y2="125"/><line x1="0" y1="250" x2="1000" y2="250"/><line x1="0" y1="375" x2="1000" y2="375"/>
+    <line x1="250" y1="0" x2="250" y2="500"/><line x1="500" y1="0" x2="500" y2="500"/><line x1="750" y1="0" x2="750" y2="500"/>
+  </g>
+  <g fill="#24344D" stroke="#54B8C5" stroke-width="1.6" stroke-opacity="0.7" stroke-linejoin="round">
+    <!-- South & East Asia Mainland -->
+    <path d="M 0 0 L 690 0 L 650 115 L 590 190 L 520 235 L 445 268 L 392 225 L 348 258 L 285 280 L 210 218 L 135 280 L 75 235 L 0 210 Z"/>
+    <!-- Korean Peninsula -->
+    <path d="M 655 112 L 692 108 L 702 166 L 668 172 Z"/>
+    <!-- Japan -->
+    <path d="M 742 105 L 788 86 L 814 148 L 764 192 L 736 168 Z"/>
+    <!-- Taiwan -->
+    <path d="M 632 232 L 650 228 L 648 258 L 630 256 Z"/>
+    <!-- Philippines -->
+    <path d="M 642 280 L 682 284 L 692 346 L 652 350 Z"/>
+    <!-- Indonesian Archipelago -->
+    <path d="M 435 338 L 690 362 L 684 386 L 426 364 Z"/>
+    <!-- Australia -->
+    <path d="M 555 414 L 820 402 L 875 462 L 850 500 L 535 500 Z"/>
+  </g>
+  <text x="690" y="295" fill="#54B8C5" opacity="0.45" font-family="IBM Plex Mono, monospace" font-size="18" letter-spacing="6">INDO-PACIFIC</text>
+</svg>

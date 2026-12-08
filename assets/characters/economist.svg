@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 360" width="240" height="360">
+  <!-- Economist / Analyst Silhouette -->
+  <g transform="translate(120, 320)">
+    <path d="M -56 -150 C -56 -202, 56 -202, 56 -150 L 46 0 L -46 0 Z" fill="#24344D" stroke="#F4F0E7" stroke-width="3.5"/>
+    <path d="M -18 -190 L 0 -145 L 18 -190" fill="none" stroke="#54B8C5" stroke-width="3"/>
+    <rect x="-32" y="-96" width="64" height="44" rx="4" fill="#101B2D" stroke="#F26B38" stroke-width="2.5"/>
+    <polyline points="-22,-64 -8,-78 6,-70 22,-86" fill="none" stroke="#F26B38" stroke-width="2.5"/>
+    <circle cx="0" cy="-242" r="40" fill="#101B2D" stroke="#F4F0E7" stroke-width="4"/>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 360" width="240" height="360">
+  <!-- Scientist Silhouette (Lab Coat & Glasses) -->
+  <g transform="translate(120, 320)">
+    <path d="M -58 -150 C -58 -202, 58 -202, 58 -150 L 52 0 L -52 0 Z" fill="#F4F0E7" stroke="#54B8C5" stroke-width="3.5"/>
+    <line x1="0" y1="-190" x2="0" y2="0" stroke="#24344D" stroke-width="2.5"/>
+    <rect x="14" y="-128" width="24" height="28" rx="3" fill="none" stroke="#54B8C5" stroke-width="2"/>
+    <circle cx="0" cy="-242" r="40" fill="#101B2D" stroke="#54B8C5" stroke-width="4"/>
+    <!-- Minimalist Glasses -->
+    <circle cx="-15" cy="-242" r="10" fill="none" stroke="#F4F0E7" stroke-width="2.5"/>
+    <circle cx="15" cy="-242" r="10" fill="none" stroke="#F4F0E7" stroke-width="2.5"/>
+    <line x1="-5" y1="-242" x2="5" y2="-242" stroke="#F4F0E7" stroke-width="2.5"/>
+  </g>
+</svg>

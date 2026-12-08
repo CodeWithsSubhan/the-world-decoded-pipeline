@@ -1,0 +1,57 @@
+{
+  "generatedAt": "2026-12-09",
+  "assets": [
+    {
+      "file": "bed_investigative_pulse.wav",
+      "type": "music_bed",
+      "durationSec": 30.0,
+      "sampleRate": 48000,
+      "channels": 2,
+      "license": "Original Procedural Synthesis (Royalty-Free / CC0)"
+    },
+    {
+      "file": "bed_historical_elegy.wav",
+      "type": "music_bed",
+      "durationSec": 30.0,
+      "sampleRate": 48000,
+      "channels": 2,
+      "license": "Original Procedural Synthesis (Royalty-Free / CC0)"
+    },
+    {
+      "file": "bed_geopolitics_tension.wav",
+      "type": "music_bed",
+      "durationSec": 30.0,
+      "sampleRate": 48000,
+      "channels": 2,
+      "license": "Original Procedural Synthesis (Royalty-Free / CC0)"
+    },
+    {
+      "file": "sfx_chapter_transition.wav",
+      "type": "sfx",
+      "durationSec": 0.85,
+      "sampleRate": 48000,
+      "channels": 2
+    },
+    {
+      "file": "sfx_data_reveal.wav",
+      "type": "sfx",
+      "durationSec": 0.55,
+      "sampleRate": 48000,
+      "channels": 2
+    },
+    {
+      "file": "sfx_timeline_tick.wav",
+      "type": "sfx",
+      "durationSec": 0.18,
+      "sampleRate": 48000,
+      "channels": 2
+    },
+    {
+      "file": "sfx_dossier_stamp.wav",
+      "type": "sfx",
+      "durationSec": 0.35,
+      "sampleRate": 48000,
+      "channels": 2
+    }
+  ]
+}

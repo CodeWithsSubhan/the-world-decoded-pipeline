@@ -1,0 +1,28 @@
+{
+  "coordinateSpace": { "width": 1000, "height": 500 },
+  "maps": [
+    { "id": "world_editorial", "file": "world_editorial.svg", "region": "Global" },
+    { "id": "europe_atlantic", "file": "europe_atlantic.svg", "region": "North Atlantic & Europe" },
+    { "id": "indo_pacific", "file": "indo_pacific.svg", "region": "Indo-Pacific & East Asia" },
+    { "id": "middle_east_med", "file": "middle_east_med.svg", "region": "Mediterranean & Middle East" },
+    { "id": "americas_corridor", "file": "americas_corridor.svg", "region": "North & South America" }
+  ],
+  "worldPins": {
+    "london": { "label": "London", "x": 466, "y": 140, "coordinates": "51.51 N, 0.13 W" },
+    "new_york": { "label": "New York", "x": 255, "y": 175, "coordinates": "40.71 N, 74.00 W" },
+    "washington_dc": { "label": "Washington, D.C.", "x": 245, "y": 184, "coordinates": "38.91 N, 77.04 W" },
+    "paris": { "label": "Paris", "x": 486, "y": 152, "coordinates": "48.86 N, 2.35 E" },
+    "berlin": { "label": "Berlin", "x": 514, "y": 138, "coordinates": "52.52 N, 13.40 E" },
+    "marseille": { "label": "Marseille", "x": 496, "y": 172, "coordinates": "43.30 N, 5.37 E" },
+    "cairo": { "label": "Cairo", "x": 566, "y": 218, "coordinates": "30.04 N, 31.24 E" },
+    "suez": { "label": "Suez Canal", "x": 574, "y": 222, "coordinates": "30.59 N, 32.27 E" },
+    "dubai": { "label": "Dubai", "x": 632, "y": 228, "coordinates": "25.20 N, 55.27 E" },
+    "mumbai": { "label": "Mumbai", "x": 684, "y": 244, "coordinates": "19.08 N, 72.88 E" },
+    "singapore": { "label": "Singapore", "x": 768, "y": 286, "coordinates": "1.35 N, 103.82 E" },
+    "beijing": { "label": "Beijing", "x": 798, "y": 168, "coordinates": "39.90 N, 116.41 E" },
+    "tokyo": { "label": "Tokyo", "x": 872, "y": 182, "coordinates": "35.68 N, 139.65 E" },
+    "sydney": { "label": "Sydney", "x": 874, "y": 394, "coordinates": "33.87 S, 151.21 E" },
+    "sao_paulo": { "label": "Sao Paulo", "x": 322, "y": 388, "coordinates": "23.55 S, 46.63 W" },
+    "toronto": { "label": "Toronto", "x": 244, "y": 162, "coordinates": "43.65 N, 79.38 W" }
+  }
+}

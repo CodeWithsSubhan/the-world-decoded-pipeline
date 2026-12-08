@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" width="1920" height="960">
+  <rect width="1000" height="500" fill="#101B2D"/>
+  <g stroke="#2E405C" stroke-width="1" stroke-dasharray="4 6" opacity="0.5">
+    <line x1="0" y1="125" x2="1000" y2="125"/><line x1="0" y1="250" x2="1000" y2="250"/><line x1="0" y1="375" x2="1000" y2="375"/>
+    <line x1="250" y1="0" x2="250" y2="500"/><line x1="500" y1="0" x2="500" y2="500"/><line x1="750" y1="0" x2="750" y2="500"/>
+  </g>
+  <g fill="#24344D" stroke="#54B8C5" stroke-width="1.6" stroke-opacity="0.7" stroke-linejoin="round">
+    <!-- Southern Europe & Anatolia -->
+    <path d="M 0 0 L 1000 0 L 1000 185 L 820 175 L 705 198 L 540 192 L 455 135 L 330 165 L 220 120 L 110 175 L 0 160 Z"/>
+    <!-- North Africa -->
+    <path d="M 0 262 L 265 256 L 445 282 L 545 278 L 575 340 L 630 435 L 620 500 L 0 500 Z"/>
+    <!-- Levant & Arabian Peninsula -->
+    <path d="M 605 215 L 745 212 L 855 268 L 930 338 L 835 442 L 710 448 L 625 322 Z"/>
+  </g>
+  <text x="275" y="222" fill="#54B8C5" opacity="0.45" font-family="IBM Plex Mono, monospace" font-size="16" letter-spacing="5">MEDITERRANEAN SEA</text>
+</svg>

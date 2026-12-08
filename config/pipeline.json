@@ -1,0 +1,45 @@
+{
+  "statuses": [
+    "topic_proposed",
+    "research_completed",
+    "script_completed",
+    "storyboard_completed",
+    "visuals_generated",
+    "voiceover_completed",
+    "video_rendered",
+    "thumbnail_generated",
+    "metadata_generated",
+    "awaiting_approval",
+    "uploaded_privately",
+    "approved_for_public_publishing",
+    "published"
+  ],
+  "episodeSubdirectories": [
+    "research",
+    "script",
+    "storyboard",
+    "visuals",
+    "narration",
+    "subtitles",
+    "thumbnail",
+    "metadata",
+    "output",
+    "logs"
+  ],
+  "qualityGates": {
+    "maxAvSyncDriftMs": 250,
+    "minResearchSources": 3,
+    "titleVariationCount": 5,
+    "thumbnailOptionCount": 3,
+    "maxYoutubeTitleChars": 100,
+    "maxYoutubeDescriptionChars": 5000,
+    "maxYoutubeTagsChars": 500,
+    "requireExplicitApprovalForPublic": true,
+    "requirePrivateInitialUpload": true
+  },
+  "retryPolicy": {
+    "maxAttempts": 3,
+    "initialBackoffMs": 2000,
+    "backoffMultiplier": 2
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "version": "2.0",
+  "name": "The World Decoded — Cinematic Documentary Thumbnail Style Guide",
+  "referenceAnalysis": {
+    "composition": "Rule-of-thirds asymmetric layout. Hero subject positioned firmly on the right 45-50% of the frame; left 50% reserved as dark, moody atmospheric negative space (storm clouds, night sky, deep navy shadow) for giant two-line typography.",
+    "lighting": "High-contrast chiaroscuro documentary lighting. Deep Midnight Navy (#101B2D) and dark teal-slate ambient shadows contrasted against warm Signal Orange / amber (#F26B38 / #FF8C32) practical light sources (open doorways, cockpit glow, lamps, firelight, wet ground reflections) and cool moonlight rim lighting.",
+    "texture": "Gritty, ultra-detailed cinematic realism with subtle atmospheric rain/mist, wet reflective surfaces, dramatic volumetric cloud depth, painterly documentary poster finish.",
+    "typography": {
+      "placement": "Left-middle quadrant, stacked 2 lines (max 2-3 words total).",
+      "line1Color": "#F4F0E7 (Paper Cream, uppercase, extra bold, tight leading)",
+      "line2Color": "#F26B38 (Signal Orange, uppercase, extra bold, larger impact scale)",
+      "accent": "Single hand-painted tapered Signal Orange brush slash underline beneath line 2.",
+      "clutterRule": "Zero corner badges, zero tiny text, zero watermarks on thumbnail — pure visual + 2-word hook for maximum mobile CTR."
+    },
+    "hardBans": [
+      "NO text, letters, numbers, or logos generated inside the AI background image (text is always composited crisply in Remotion).",
+      "NO fake photographs of real living/missing people's faces — use mysterious rear silhouettes, environments, vehicles, and real historical objects.",
+      "NO flat vector clipart look."
+    ]
+  },
+  "masterPromptTemplate": "Cinematic documentary key art illustration for a YouTube mystery film, 16:9 widescreen composition. {{SCENE_DESCRIPTION}}. Dramatic right-heavy composition with the main subject and warm glowing amber-orange practical lighting on the right side, leaving dark moody storm clouds and deep midnight navy (#101B2D) negative space on the left half for clean framing. High-contrast chiaroscuro lighting, cool moonlit rim light, subtle falling rain and atmospheric mist, wet reflective foreground, ultra-detailed painterly realism, 35mm cinema film look, sharp focus, no text, no letters, no words, no watermarks, no UI.",
+  "negativePrompt": "text, words, letters, watermark, logo, signature, cartoon, flat vector, clipart, bright pastel, cluttered background, blurry, low contrast, split screen collage",
+  "conceptArchetypes": [
+    {
+      "id": "concept_1",
+      "name": "Silhouetted Protagonist & Practical Glow",
+      "angle": "Rear silhouette of a mysterious figure standing in the right foreground looking toward the central historical object illuminated by warm amber light against a dark stormy sky."
+    },
+    {
+      "id": "concept_2",
+      "name": "Dramatic Environmental Scale",
+      "angle": "Wide cinematic angle of the iconic location or vehicle in dramatic night/storm weather with a tiny isolated human figure or detail creating scale and tension."
+    },
+    {
+      "id": "concept_3",
+      "name": "Macro Evidence & Moody Depth",
+      "angle": "Dramatic close-up of the single most iconic physical clue or artefact bathed in warm spotlight on the right, with a dark atmospheric backdrop fading into deep navy on the left."
+    }
+  ]
+}

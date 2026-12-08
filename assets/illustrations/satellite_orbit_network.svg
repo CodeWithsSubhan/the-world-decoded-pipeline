@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <rect width="1600" height="900" fill="#101B2D"/>
+  <!-- Planet Arc -->
+  <circle cx="800" cy="1080" r="640" fill="#1B2B44" stroke="#54B8C5" stroke-width="3"/>
+  <!-- Orbital Rings -->
+  <ellipse cx="800" cy="460" rx="560" ry="175" fill="none" stroke="#54B8C5" stroke-width="2" stroke-dasharray="10 8" opacity="0.65" transform="rotate(-12 800 460)"/>
+  <ellipse cx="800" cy="460" rx="430" ry="125" fill="none" stroke="#F26B38" stroke-width="2.5" opacity="0.85" transform="rotate(14 800 460)"/>
+  <!-- Satellite Node 1 -->
+  <g transform="translate(1150, 315) rotate(-18)">
+    <rect x="-78" y="-12" width="52" height="24" fill="#54B8C5" stroke="#F4F0E7" stroke-width="1.5"/>
+    <rect x="26" y="-12" width="52" height="24" fill="#54B8C5" stroke="#F4F0E7" stroke-width="1.5"/>
+    <rect x="-22" y="-18" width="44" height="36" rx="4" fill="#F4F0E7"/>
+    <circle cx="0" cy="0" r="6" fill="#F26B38"/>
+  </g>
+  <!-- Telemetry Beam -->
+  <polygon points="1150,335 900,560 980,585" fill="#F26B38" opacity="0.18"/>
+  <circle cx="940" cy="570" r="10" fill="#F26B38" stroke="#F4F0E7" stroke-width="3"/>
+</svg>

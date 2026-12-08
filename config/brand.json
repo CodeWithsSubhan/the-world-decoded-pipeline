@@ -1,0 +1,84 @@
+{
+  "channel": {
+    "name": "The World Decoded",
+    "tagline": "Complex stories. Real events. Clearly explained.",
+    "language": "en-GB",
+    "audienceRegions": ["US", "GB", "EU", "CA", "WORLDWIDE"],
+    "categories": [
+      "Mysteries and investigations",
+      "History and forgotten events",
+      "Geopolitics and world affairs",
+      "Science and technology",
+      "Business and economics",
+      "Disasters and human stories"
+    ]
+  },
+  "palette": {
+    "midnightNavy": "#101B2D",
+    "paperCream": "#F4F0E7",
+    "signalOrange": "#F26B38",
+    "dataTeal": "#54B8C5",
+    "mutedSlate": "#24344D",
+    "hairlineBorder": "#2E405C",
+    "inkDark": "#141D2B",
+    "mutedText": "#9FB0C7"
+  },
+  "typography": {
+    "display": {
+      "family": "Manrope",
+      "weight": 800,
+      "fallback": "sans-serif"
+    },
+    "body": {
+      "family": "Inter",
+      "weights": [400, 500, 600, 700],
+      "fallback": "sans-serif"
+    },
+    "mono": {
+      "family": "IBM Plex Mono",
+      "weights": [400, 500, 600],
+      "fallback": "monospace"
+    }
+  },
+  "video": {
+    "longForm": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "aspectRatio": "16:9",
+      "minDurationSec": 480,
+      "maxDurationSec": 840,
+      "codec": "h264",
+      "pixelFormat": "yuv420p",
+      "crf": 18,
+      "audioCodec": "aac",
+      "audioBitrate": "192k",
+      "audioSampleRate": 48000,
+      "targetLufs": -14
+    },
+    "short": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "aspectRatio": "9:16",
+      "minDurationSec": 30,
+      "maxDurationSec": 60,
+      "codec": "h264",
+      "pixelFormat": "yuv420p",
+      "crf": 18,
+      "audioCodec": "aac",
+      "audioBitrate": "192k",
+      "audioSampleRate": 48000,
+      "targetLufs": -14
+    }
+  },
+  "thumbnail": {
+    "width": 1280,
+    "height": 720,
+    "aspectRatio": "16:9",
+    "format": "jpeg",
+    "maxFileSizeBytes": 2097152,
+    "candidatesPerEpisode": 3,
+    "maxHeadlineWords": 4
+  }
+}

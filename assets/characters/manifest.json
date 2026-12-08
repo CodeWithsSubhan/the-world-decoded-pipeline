@@ -1,0 +1,11 @@
+{
+  "style": "Minimalist flat-editorial geometric silhouettes for The World Decoded",
+  "characters": [
+    { "id": "investigator", "file": "investigator.svg", "accent": "#F26B38", "roles": ["journalist", "detective", "investigator"] },
+    { "id": "diplomat", "file": "diplomat.svg", "accent": "#54B8C5", "roles": ["official", "politician", "diplomat"] },
+    { "id": "scientist", "file": "scientist.svg", "accent": "#54B8C5", "roles": ["researcher", "engineer", "scientist"] },
+    { "id": "economist", "file": "economist.svg", "accent": "#F4F0E7", "roles": ["analyst", "banker", "economist"] },
+    { "id": "historian", "file": "historian.svg", "accent": "#F4F0E7", "roles": ["archivist", "witness", "historian"] },
+    { "id": "crowd_group", "file": "crowd_group.svg", "accent": "#F26B38", "roles": ["public", "citizens", "protesters"] }
+  ]
+}

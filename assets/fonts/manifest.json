@@ -1,0 +1,30 @@
+{
+  "license": "SIL Open Font License 1.1 (OFL)",
+  "families": [
+    {
+      "family": "Manrope",
+      "role": "display",
+      "files": [
+        { "weight": 700, "file": "Manrope-Bold.woff2", "format": "woff2" },
+        { "weight": 800, "file": "Manrope-ExtraBold.woff2", "format": "woff2" }
+      ]
+    },
+    {
+      "family": "Inter",
+      "role": "body",
+      "files": [
+        { "weight": 400, "file": "Inter-Regular.woff2", "format": "woff2" },
+        { "weight": 600, "file": "Inter-SemiBold.woff2", "format": "woff2" },
+        { "weight": 700, "file": "Inter-Bold.woff2", "format": "woff2" }
+      ]
+    },
+    {
+      "family": "IBM Plex Mono",
+      "role": "mono",
+      "files": [
+        { "weight": 400, "file": "IBMPlexMono-Regular.ttf", "format": "truetype" },
+        { "weight": 600, "file": "IBMPlexMono-SemiBold.ttf", "format": "truetype" }
+      ]
+    }
+  ]
+}
