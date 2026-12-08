@@ -13,18 +13,6 @@ Paste this single line into any AI coding agent to clone, install, verify, and u
 Download and set up https://github.com/CodeWithsSubhan/the-world-decoded-pipeline.git automatically: clone the repo, install all dependencies in root and engine/remotion using pnpm (install pnpm if missing), install Python edge-tts, verify Node.js/FFmpeg/Chrome, run npm run check:env, npm run db:init, and npm run assets:verify, fix any setup issues automatically, then read docs/ARCHITECTURE.md and STEP_BY_STEP.txt and confirm when the pipeline is ready to produce a documentary.
 ```
 
-### One-Line Terminal Setup (Windows PowerShell)
-
-```powershell
-git clone https://github.com/CodeWithsSubhan/the-world-decoded-pipeline.git; cd the-world-decoded-pipeline; pnpm install; cd engine\remotion; pnpm install; cd ..\..; pip install --quiet edge-tts; npm run check:env; npm run db:init; npm run assets:verify
-```
-
-### One-Line Terminal Setup (macOS / Linux)
-
-```bash
-git clone https://github.com/CodeWithsSubhan/the-world-decoded-pipeline.git && cd the-world-decoded-pipeline && pnpm install && (cd engine/remotion && pnpm install) && pip install -q edge-tts && npm run check:env && npm run db:init && npm run assets:verify
-```
-
 ---
 
 ## Repository Layout
