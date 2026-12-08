@@ -10,7 +10,7 @@
 Paste this single line into any AI coding agent to clone, install, verify, and understand the entire pipeline automatically:
 
 ```text
-Clone https://github.com/CodeWithsSubhan/the-world-decoded-pipeline.git, install root and engine/remotion dependencies with pnpm, install Python edge-tts, run `npm run check:env`, `npm run db:init`, and `npm run assets:verify`, then read `docs/ARCHITECTURE.md` and `STEP_BY_STEP.txt` so you are ready to produce our first documentary episode.
+Download and set up https://github.com/CodeWithsSubhan/the-world-decoded-pipeline.git automatically: clone the repo, install all dependencies in root and engine/remotion using pnpm (install pnpm if missing), install Python edge-tts, verify Node.js/FFmpeg/Chrome, run npm run check:env, npm run db:init, and npm run assets:verify, fix any setup issues automatically, then read docs/ARCHITECTURE.md and STEP_BY_STEP.txt and confirm when the pipeline is ready to produce a documentary.
 ```
 
 ### One-Line Terminal Setup (Windows PowerShell)
