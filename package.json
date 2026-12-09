@@ -12,6 +12,8 @@
     "episode:init": "node scripts/init-episode.mjs",
     "db:init": "node scripts/init-db.mjs",
     "assets:verify": "node scripts/verify-assets.mjs",
+    "validate:visuals": "node scripts/validate-storyboard-visuals.mjs",
+    "render:episode": "node scripts/render-episode.mjs",
     "youtube:auth": "node --use-system-ca services/youtube/auth.mjs",
     "youtube:upload": "node --use-system-ca services/youtube/upload.mjs",
     "youtube:publish": "node --use-system-ca services/youtube/publish.mjs"

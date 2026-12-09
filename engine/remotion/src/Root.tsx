@@ -1,11 +1,9 @@
 import React from 'react';
 import { Composition, Still } from 'remotion';
 import { DocumentaryEpisode } from './DocumentaryEpisode';
-import { ThumbnailStill } from './ThumbnailStill';
 import { CooperDocumentary, type CooperDocumentaryProps } from './CooperDocumentary';
-import { CooperThumbnail, type CooperThumbnailProps } from '../../components/cooper/CooperThumbnail';
 import { CinemaThumbnail, type CinemaThumbnailProps } from '../../components/studio/CinemaThumbnail';
-import { SMOKE_TEST_EPISODE_PROPS, SMOKE_TEST_THUMBNAIL_PROPS } from './sampleProps';
+import { SMOKE_TEST_EPISODE_PROPS } from './sampleProps';
 import { BRAND } from './theme';
 import type { DocumentaryEpisodeProps } from './types';
 
@@ -51,14 +49,8 @@ const DEFAULT_COOPER_PROPS: CooperDocumentaryProps = {
   ],
 };
 
-const DEFAULT_COOPER_THUMB: CooperThumbnailProps = {
-  variant: 'concept_1',
-  headline: 'HE VANISHED',
-  sublabel: '1971 // BOEING 727',
-};
-
 const DEFAULT_CINEMA_THUMB: CinemaThumbnailProps = {
-  backgroundPublicPath: 'archival/airport_tarmac_night.jpg',
+  backgroundPublicPath: 'thumbnails/ai_bg_concept1.jpg',
   topWord: 'HE',
   bottomWord: 'VANISHED',
   accentSlash: true,
@@ -116,22 +108,7 @@ export const RemotionRoot: React.FC = () => {
         })}
       />
 
-      <Still
-        id="ThumbnailStill"
-        component={ThumbnailStill}
-        width={BRAND.thumbnail.width}
-        height={BRAND.thumbnail.height}
-        defaultProps={SMOKE_TEST_THUMBNAIL_PROPS}
-      />
-
-      <Still
-        id="CooperThumbnail"
-        component={CooperThumbnail}
-        width={BRAND.thumbnail.width}
-        height={BRAND.thumbnail.height}
-        defaultProps={DEFAULT_COOPER_THUMB}
-      />
-
+      {/* Sole Official Thumbnail Compositor: AI Key Art + Studio Typography */}
       <Still
         id="CinemaThumbnail"
         component={CinemaThumbnail}

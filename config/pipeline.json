@@ -35,7 +35,10 @@
     "maxYoutubeDescriptionChars": 5000,
     "maxYoutubeTagsChars": 500,
     "requireExplicitApprovalForPublic": true,
-    "requirePrivateInitialUpload": true
+    "requirePrivateInitialUpload": true,
+    "minImageShotsRatio": 0.45,
+    "requireAiKeyArtThumbnail": true,
+    "banCodedOnlyThumbnails": true
   },
   "retryPolicy": {
     "maxAttempts": 3,
